@@ -1,7 +1,7 @@
 
 $sfgjhfg234124qweqe = Join-Path $env:AppData "Microsoft";
 $hgfehwg1u2123df= "sdjkghjkldshgjkldhsgjkdshgjkhkjfgl;kjkldsgjl;kdjgkeiorgjioejrgjdlksjglkjdsgkdsgkh";
-$gggie128kmnvvkr3rf = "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"
+$gggie128kmnvvkr3rf = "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"
 $uuuieuyugfjgh8978dfg= "sdjkdgdgdgghjkldshgjkldhsgjkdshgjkhkjfgl;kjkldsgjl;kdjgkeiorgjioejrgjdlksjglkjdsgkdsgkh";
 $iiiowcsjoooodfhjfpp12df = (Get-WmiObject Win32_NetworkAdapterConfiguration | Where-Object { $_.IPAddress -ne $null }).IPAddress[0]
 $currentTime = Get-Date -Format "MMdd_HHmm"
